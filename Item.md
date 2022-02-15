@@ -1,4 +1,4 @@
-This mod adds a single item: the Boiled Egg
+This mod adds a single item: Boiled Egg
 
 # Food Items
 ### Boiled Egg
