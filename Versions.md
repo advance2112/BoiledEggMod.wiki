@@ -11,3 +11,5 @@
 # Minecraft 1.18
 * ## Boiled Egg 1.0
     Version currently in development
+* ## Boiled Egg 1.1
+    Fixed bug idk lol
